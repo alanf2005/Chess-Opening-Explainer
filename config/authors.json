@@ -1,0 +1,48 @@
+{
+  "_note": "Lichess study authors picked from the study browser (topics: opening / openings / opening theory, sorted by most popular). Usernames are copied from screenshots; a few were truncated on screen and are marked uncertain. fetch_lichess.py logs any username that returns 404 so it can be fixed here.",
+  "batch_1": [
+    {"username": "LeninPerez", "covers": ["london", "italian", "ruy_lopez", "english", "queens_gambit"], "why": "Most-liked opening studies on the site; chapters named 'Scheme and Plans' suggest real prose"},
+    {"username": "heyucatchthis", "covers": ["caro_kann", "sicilian", "ruy_lopez", "queens_gambit"], "why": "Caro-Kann, Sicilian, Ruy Lopez, Slav and Semi-Slav studies"},
+    {"username": "caelT8", "covers": ["london", "queens_gambit", "caro_kann", "french"], "why": "Covers French, which few others do"},
+    {"username": "Peng_Dehuai1898-1974", "covers": ["ruy_lopez", "french", "sicilian", "london"], "why": "Repertoire-style studies with move-order discussion"},
+    {"username": "GiftyOliver", "covers": ["kings_indian", "london"], "why": "Full-guide studies"},
+    {"username": "Harry_512", "covers": ["italian"], "why": "Italian all variations"},
+    {"username": "Aron10911", "covers": ["sicilian"], "why": "Sicilian all variations"},
+    {"username": "yogansairajakumar", "covers": ["caro_kann"], "why": "Caro-Kann exchange and advance"},
+    {"username": "ChessBeginner210", "covers": ["english"], "why": "English Opening by variation"},
+    {"username": "H-Bombmxpwr", "covers": ["english"], "why": "English with an 'Ideas and Concepts' chapter"},
+    {"username": "K1N6M4K3R", "covers": ["kings_indian", "english"], "why": "Chapters split into moves / practice / analysis"},
+    {"username": "NaNee2014", "covers": ["kings_indian"], "why": "King's Indian classical variations"},
+    {"username": "Expender", "covers": ["queens_gambit"], "why": "Queen's Gambit with a 'Structure' chapter"},
+    {"username": "EverGiven", "covers": ["caro_kann"], "why": "Caro-Kann advance"},
+    {"username": "rooks-pawn", "covers": ["french"], "why": "French advance, exchange, Rubinstein"},
+    {"username": "gabesness", "covers": ["caro_kann"], "why": "Caro-Kann 'Ideas and Flaws'"},
+    {"username": "andrew_tsiri", "covers": ["sicilian"], "why": "Open Sicilian and Najdorf"},
+    {"username": "AlanManoj", "covers": ["london"], "why": "'Ideas in the London System' - plan-focused"}
+  ],
+  "batch_2": [
+    {"username": "andrewtsiri", "covers": ["sicilian"], "why": "Sicilian pros and cons, open and closed"},
+    {"username": "mAtteoYOsef07", "covers": ["london"]},
+    {"username": "jacs_gambit", "covers": ["london"]},
+    {"username": "sentinel_of_truth", "covers": ["london"]},
+    {"username": "NoseKnowsAll", "covers": ["caro_kann"]},
+    {"username": "DuoCalc31123", "covers": ["caro_kann"]},
+    {"username": "fletchgraham", "covers": ["caro_kann"]},
+    {"username": "njswift", "covers": ["caro_kann"]},
+    {"username": "Bosburp", "covers": ["queens_gambit"]},
+    {"username": "mlgfoxzx", "covers": ["kings_indian"]},
+    {"username": "Monnt", "covers": ["sicilian"]},
+    {"username": "mannaranchess", "covers": ["sicilian"]},
+    {"username": "Tictaschess", "covers": ["sicilian"]},
+    {"username": "TanmayVerma939", "covers": ["italian"]},
+    {"username": "StrixYT", "covers": ["italian"]},
+    {"username": "m_t-N", "covers": ["italian"]},
+    {"username": "Ruchess27", "covers": ["sicilian"], "uncertain": "shown as 'WIM Ruchess27'; WIM is a title, not part of the name"},
+    {"username": "Zig_Zag_Zug_Zwang", "covers": ["sicilian"], "uncertain": "shown as 'FM Zig_Zag_Zug_Zwang' and truncated"}
+  ],
+  "skipped": {
+    "reason": "Mostly gambits, traps, or checkmate collections outside the 10 target families",
+    "usernames": ["Phil224", "RuyLopez1000", "Green_Frog96", "ChEsSbOy197", "lilliputiense", "kokunan123456", "Gorenshteyn", "Yonushke", "Icy_Clench", "Kingnandi", "Chessmate_0204"]
+  },
+  "gaps": "No Scandinavian study found in the screenshots. Wikipedia covers it; add an author here if you find one."
+}

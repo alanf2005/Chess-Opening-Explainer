@@ -1,0 +1,627 @@
+{
+  "passages": 25030,
+  "duplicates_removed": 396,
+  "total_words": 2395909,
+  "by_source": {
+    "lichess": 11736,
+    "wikipedia": 1717,
+    "wikibooks": 2999,
+    "stackexchange": 8578
+  },
+  "by_family": {
+    "general": 5184,
+    "sicilian": 3276,
+    "caro_kann": 1883,
+    "queens_gambit": 1783,
+    "french": 1593,
+    "ruy_lopez": 1409,
+    "italian": 1271,
+    "english": 939,
+    "london": 765,
+    "kings_indian": 763,
+    "scotch_game": 490,
+    "kings_gambit": 400,
+    "scandinavian": 349,
+    "catalan_opening": 345,
+    "philidor_defense": 323,
+    "alekhine_defense": 291,
+    "vienna_game": 279,
+    "nimzo_indian_defense": 264,
+    "benoni_defense": 251,
+    "indian_defense": 212,
+    "dutch_defense": 182,
+    "four_knights_game": 170,
+    "bird_opening": 166,
+    "petrovs_defense": 157,
+    "kings_indian_attack": 146,
+    "nimzowitsch_defense": 144,
+    "grunfeld_defense": 141,
+    "pirc_defense": 122,
+    "reti_opening": 120,
+    "bishops_opening": 107,
+    "kings_pawn_game": 102,
+    "queens_pawn_game": 101,
+    "ponziani_opening": 75,
+    "danish_gambit": 75,
+    "queens_indian_defense": 75,
+    "blackmar_diemer_gambit": 71,
+    "modern_defense": 66,
+    "benko_gambit": 58,
+    "zukertort_opening": 58,
+    "tarrasch_defense": 58,
+    "nimzo_larsen_attack": 56,
+    "center_game": 49,
+    "owen_defense": 45,
+    "latvian_gambit": 44,
+    "englund_gambit": 41,
+    "trompowsky_attack": 40,
+    "grob_opening": 37,
+    "polish_opening": 35,
+    "elephant_gambit": 33,
+    "colle_system": 26,
+    "kings_knight_opening": 20,
+    "torre_attack": 19,
+    "old_indian_defense": 18,
+    "bogo_indian_defense": 16,
+    "st_george_defense": 15,
+    "borg_defense": 15,
+    "vienna_gambit": 14,
+    "van_geet_opening": 14,
+    "sodium_attack": 14,
+    "kings_pawn_opening": 14,
+    "barnes_opening": 13,
+    "vant_kruijs_opening": 13,
+    "yusupov_rubinstein_system": 12,
+    "anderssens_opening": 12,
+    "ware_opening": 11,
+    "hungarian_opening": 11,
+    "richter_veresov_attack": 10,
+    "bongcloud_attack": 9,
+    "three_knights_opening": 8,
+    "kadas_opening": 8,
+    "australian_defense": 7,
+    "barnes_defense": 7,
+    "amar_opening": 6,
+    "hippopotamus_defense": 6,
+    "mieses_opening": 5,
+    "mikenas_defense": 5,
+    "neo_grunfeld_defense": 5,
+    "clemenz_opening": 5,
+    "mexican_defense": 4,
+    "polish_defense": 4,
+    "irish_gambit": 4,
+    "robatsch_defense": 3,
+    "vulture_defense": 3,
+    "horwitz_defense": 3,
+    "portuguese_opening": 3,
+    "lion_defense": 3,
+    "duras_gambit": 3,
+    "saragossa_opening": 2,
+    "paleface_attack": 2,
+    "gunderam_defense": 2,
+    "global_opening": 1,
+    "creepy_crawly_formation": 1,
+    "amazon_attack": 1,
+    "kangaroo_defense": 1,
+    "lemming_defense": 1,
+    "ware_defense": 1,
+    "rat_defense": 1,
+    "czech_defense": 1,
+    "goldsmith_defense": 1,
+    "carr_defense": 1,
+    "blumenfeld_countergambit": 1,
+    "valencia_opening": 1
+  },
+  "by_family_and_source": {
+    "london": {
+      "lichess": 582,
+      "wikipedia": 12,
+      "wikibooks": 36,
+      "stackexchange": 135
+    },
+    "caro_kann": {
+      "lichess": 1340,
+      "wikipedia": 22,
+      "wikibooks": 195,
+      "stackexchange": 326
+    },
+    "petrovs_defense": {
+      "lichess": 18,
+      "wikipedia": 30,
+      "wikibooks": 99,
+      "stackexchange": 10
+    },
+    "scandinavian": {
+      "lichess": 185,
+      "wikipedia": 26,
+      "wikibooks": 66,
+      "stackexchange": 72
+    },
+    "sicilian": {
+      "lichess": 2178,
+      "wikipedia": 143,
+      "wikibooks": 319,
+      "stackexchange": 636
+    },
+    "ponziani_opening": {
+      "lichess": 16,
+      "wikipedia": 23,
+      "wikibooks": 30,
+      "stackexchange": 6
+    },
+    "kings_gambit": {
+      "lichess": 192,
+      "wikipedia": 30,
+      "wikibooks": 80,
+      "stackexchange": 98
+    },
+    "french": {
+      "lichess": 1089,
+      "wikipedia": 52,
+      "wikibooks": 179,
+      "stackexchange": 273
+    },
+    "ruy_lopez": {
+      "lichess": 729,
+      "wikipedia": 129,
+      "wikibooks": 332,
+      "stackexchange": 219
+    },
+    "philidor_defense": {
+      "lichess": 235,
+      "wikipedia": 19,
+      "wikibooks": 51,
+      "stackexchange": 18
+    },
+    "queens_gambit": {
+      "lichess": 937,
+      "wikipedia": 144,
+      "wikibooks": 229,
+      "stackexchange": 473
+    },
+    "kings_indian": {
+      "lichess": 490,
+      "wikipedia": 28,
+      "wikibooks": 31,
+      "stackexchange": 214
+    },
+    "english": {
+      "lichess": 744,
+      "wikipedia": 16,
+      "wikibooks": 46,
+      "stackexchange": 133
+    },
+    "italian": {
+      "lichess": 756,
+      "wikipedia": 105,
+      "wikibooks": 240,
+      "stackexchange": 170
+    },
+    "bird_opening": {
+      "lichess": 68,
+      "wikipedia": 14,
+      "wikibooks": 34,
+      "stackexchange": 50
+    },
+    "nimzowitsch_defense": {
+      "lichess": 115,
+      "wikipedia": 6,
+      "wikibooks": 11,
+      "stackexchange": 12
+    },
+    "vienna_game": {
+      "lichess": 196,
+      "wikipedia": 24,
+      "wikibooks": 34,
+      "stackexchange": 25
+    },
+    "alekhine_defense": {
+      "lichess": 160,
+      "wikipedia": 28,
+      "wikibooks": 53,
+      "stackexchange": 50
+    },
+    "dutch_defense": {
+      "lichess": 90,
+      "wikipedia": 12,
+      "wikibooks": 42,
+      "stackexchange": 38
+    },
+    "four_knights_game": {
+      "lichess": 89,
+      "wikipedia": 26,
+      "wikibooks": 35,
+      "stackexchange": 20
+    },
+    "nimzo_indian_defense": {
+      "lichess": 157,
+      "wikipedia": 51,
+      "wikibooks": 23,
+      "stackexchange": 33
+    },
+    "catalan_opening": {
+      "lichess": 283,
+      "wikipedia": 21,
+      "wikibooks": 3,
+      "stackexchange": 38
+    },
+    "queens_pawn_game": {
+      "lichess": 32,
+      "wikipedia": 6,
+      "wikibooks": 55,
+      "stackexchange": 8
+    },
+    "barnes_opening": {
+      "lichess": 1,
+      "wikibooks": 12
+    },
+    "benko_gambit": {
+      "lichess": 15,
+      "wikipedia": 10,
+      "wikibooks": 12,
+      "stackexchange": 21
+    },
+    "elephant_gambit": {
+      "lichess": 10,
+      "wikipedia": 3,
+      "wikibooks": 6,
+      "stackexchange": 14
+    },
+    "nimzo_larsen_attack": {
+      "lichess": 29,
+      "wikipedia": 13,
+      "wikibooks": 11,
+      "stackexchange": 3
+    },
+    "scotch_game": {
+      "lichess": 348,
+      "wikipedia": 29,
+      "wikibooks": 26,
+      "stackexchange": 87
+    },
+    "bishops_opening": {
+      "lichess": 30,
+      "wikipedia": 15,
+      "wikibooks": 40,
+      "stackexchange": 22
+    },
+    "indian_defense": {
+      "lichess": 3,
+      "wikipedia": 66,
+      "wikibooks": 139,
+      "stackexchange": 4
+    },
+    "danish_gambit": {
+      "lichess": 33,
+      "wikipedia": 7,
+      "wikibooks": 22,
+      "stackexchange": 13
+    },
+    "modern_defense": {
+      "lichess": 6,
+      "wikipedia": 13,
+      "wikibooks": 15,
+      "stackexchange": 32
+    },
+    "queens_indian_defense": {
+      "lichess": 32,
+      "wikipedia": 10,
+      "wikibooks": 6,
+      "stackexchange": 27
+    },
+    "bogo_indian_defense": {
+      "lichess": 3,
+      "wikipedia": 6,
+      "wikibooks": 1,
+      "stackexchange": 6
+    },
+    "kings_indian_attack": {
+      "lichess": 85,
+      "wikipedia": 9,
+      "wikibooks": 1,
+      "stackexchange": 51
+    },
+    "pirc_defense": {
+      "lichess": 46,
+      "wikipedia": 21,
+      "wikibooks": 23,
+      "stackexchange": 32
+    },
+    "zukertort_opening": {
+      "lichess": 3,
+      "wikibooks": 22,
+      "stackexchange": 33
+    },
+    "blackmar_diemer_gambit": {
+      "lichess": 24,
+      "wikipedia": 27,
+      "wikibooks": 12,
+      "stackexchange": 8
+    },
+    "trompowsky_attack": {
+      "lichess": 20,
+      "wikipedia": 6,
+      "wikibooks": 4,
+      "stackexchange": 10
+    },
+    "richter_veresov_attack": {
+      "lichess": 3,
+      "wikipedia": 4,
+      "wikibooks": 3
+    },
+    "grunfeld_defense": {
+      "lichess": 64,
+      "wikipedia": 19,
+      "wikibooks": 12,
+      "stackexchange": 46
+    },
+    "benoni_defense": {
+      "lichess": 144,
+      "wikipedia": 48,
+      "wikibooks": 11,
+      "stackexchange": 48
+    },
+    "vienna_gambit": {
+      "lichess": 1,
+      "wikibooks": 10,
+      "stackexchange": 3
+    },
+    "reti_opening": {
+      "lichess": 63,
+      "wikipedia": 5,
+      "wikibooks": 6,
+      "stackexchange": 46
+    },
+    "torre_attack": {
+      "lichess": 11,
+      "wikipedia": 5,
+      "wikibooks": 2,
+      "stackexchange": 1
+    },
+    "yusupov_rubinstein_system": {
+      "lichess": 8,
+      "stackexchange": 4
+    },
+    "owen_defense": {
+      "lichess": 7,
+      "wikipedia": 9,
+      "wikibooks": 11,
+      "stackexchange": 18
+    },
+    "robatsch_defense": {
+      "lichess": 3
+    },
+    "tarrasch_defense": {
+      "lichess": 31,
+      "wikipedia": 15,
+      "wikibooks": 8,
+      "stackexchange": 4
+    },
+    "old_indian_defense": {
+      "lichess": 4,
+      "wikipedia": 4,
+      "wikibooks": 1,
+      "stackexchange": 9
+    },
+    "australian_defense": {
+      "lichess": 5,
+      "wikibooks": 2
+    },
+    "center_game": {
+      "lichess": 12,
+      "wikipedia": 13,
+      "wikibooks": 19,
+      "stackexchange": 5
+    },
+    "colle_system": {
+      "lichess": 3,
+      "wikipedia": 8,
+      "stackexchange": 15
+    },
+    "englund_gambit": {
+      "lichess": 8,
+      "wikipedia": 14,
+      "wikibooks": 15,
+      "stackexchange": 4
+    },
+    "general": {
+      "wikipedia": 340,
+      "stackexchange": 4844
+    },
+    "grob_opening": {
+      "wikipedia": 6,
+      "wikibooks": 17,
+      "stackexchange": 14
+    },
+    "latvian_gambit": {
+      "wikipedia": 14,
+      "wikibooks": 25,
+      "stackexchange": 5
+    },
+    "polish_opening": {
+      "wikipedia": 6,
+      "wikibooks": 8,
+      "stackexchange": 21
+    },
+    "st_george_defense": {
+      "wikipedia": 5,
+      "wikibooks": 10
+    },
+    "van_geet_opening": {
+      "wikibooks": 14
+    },
+    "sodium_attack": {
+      "wikibooks": 2,
+      "stackexchange": 12
+    },
+    "anderssens_opening": {
+      "wikibooks": 4,
+      "stackexchange": 8
+    },
+    "ware_opening": {
+      "wikibooks": 11
+    },
+    "amar_opening": {
+      "wikibooks": 6
+    },
+    "global_opening": {
+      "wikibooks": 1
+    },
+    "creepy_crawly_formation": {
+      "wikibooks": 1
+    },
+    "hippopotamus_defense": {
+      "wikibooks": 2,
+      "stackexchange": 4
+    },
+    "saragossa_opening": {
+      "wikibooks": 2
+    },
+    "mieses_opening": {
+      "wikibooks": 5
+    },
+    "mikenas_defense": {
+      "wikibooks": 3,
+      "stackexchange": 2
+    },
+    "mexican_defense": {
+      "wikibooks": 4
+    },
+    "vulture_defense": {
+      "wikibooks": 2,
+      "stackexchange": 1
+    },
+    "polish_defense": {
+      "wikibooks": 1,
+      "stackexchange": 3
+    },
+    "paleface_attack": {
+      "wikibooks": 2
+    },
+    "neo_grunfeld_defense": {
+      "wikibooks": 1,
+      "stackexchange": 4
+    },
+    "amazon_attack": {
+      "wikibooks": 1
+    },
+    "horwitz_defense": {
+      "wikibooks": 3
+    },
+    "kangaroo_defense": {
+      "wikibooks": 1
+    },
+    "kings_pawn_game": {
+      "wikibooks": 87,
+      "stackexchange": 15
+    },
+    "vant_kruijs_opening": {
+      "wikibooks": 5,
+      "stackexchange": 8
+    },
+    "lemming_defense": {
+      "wikibooks": 1
+    },
+    "borg_defense": {
+      "wikibooks": 11,
+      "stackexchange": 4
+    },
+    "ware_defense": {
+      "wikibooks": 1
+    },
+    "rat_defense": {
+      "wikibooks": 1
+    },
+    "portuguese_opening": {
+      "wikibooks": 3
+    },
+    "lion_defense": {
+      "wikibooks": 3
+    },
+    "czech_defense": {
+      "wikibooks": 1
+    },
+    "kings_knight_opening": {
+      "wikibooks": 20
+    },
+    "bongcloud_attack": {
+      "wikibooks": 4,
+      "stackexchange": 5
+    },
+    "three_knights_opening": {
+      "wikibooks": 8
+    },
+    "irish_gambit": {
+      "wikibooks": 4
+    },
+    "gunderam_defense": {
+      "wikibooks": 2
+    },
+    "kings_pawn_opening": {
+      "wikibooks": 13,
+      "stackexchange": 1
+    },
+    "duras_gambit": {
+      "wikibooks": 3
+    },
+    "goldsmith_defense": {
+      "wikibooks": 1
+    },
+    "carr_defense": {
+      "wikibooks": 1
+    },
+    "barnes_defense": {
+      "wikibooks": 7
+    },
+    "hungarian_opening": {
+      "wikibooks": 9,
+      "stackexchange": 2
+    },
+    "clemenz_opening": {
+      "wikibooks": 5
+    },
+    "kadas_opening": {
+      "wikibooks": 8
+    },
+    "blumenfeld_countergambit": {
+      "stackexchange": 1
+    },
+    "valencia_opening": {
+      "stackexchange": 1
+    }
+  },
+  "lichess_authors": {
+    "NoseKnowsAll": 2467,
+    "Peng_Dehuai1898-1974": 1811,
+    "Bosburp": 1350,
+    "LeninPerez": 1155,
+    "mAtteoYOsef07": 825,
+    "njswift": 735,
+    "mannaranchess": 730,
+    "Zig_Zag_Zug_Zwang": 511,
+    "caelT8": 390,
+    "GiftyOliver": 262,
+    "H-Bombmxpwr": 183,
+    "NaNee2014": 153,
+    "gabesness": 147,
+    "heyucatchthis": 132,
+    "rooks-pawn": 131,
+    "fletchgraham": 105,
+    "ChessBeginner210": 96,
+    "AlanManoj": 95,
+    "Monnt": 66,
+    "m_t-N": 60,
+    "jacs_gambit": 52,
+    "andrew_tsiri": 49,
+    "StrixYT": 45,
+    "mlgfoxzx": 38,
+    "TanmayVerma939": 34,
+    "EverGiven": 32,
+    "DuoCalc31123": 28,
+    "Aron10911": 24,
+    "andrewtsiri": 22,
+    "Expender": 4,
+    "K1N6M4K3R": 2,
+    "Ruchess27": 2
+  }
+}

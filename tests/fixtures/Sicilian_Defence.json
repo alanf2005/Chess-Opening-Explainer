@@ -1,0 +1,12 @@
+{
+ "requested_title": "Sicilian Defence",
+ "title": "Sicilian Defence",
+ "pageid": 12345,
+ "url": "https://en.wikipedia.org/wiki/Sicilian_Defence",
+ "extract": "The Sicilian Defence is a chess opening that begins with 1. e4 c5. Black fights for the centre asymmetrically, trading a flank pawn for White's central d-pawn in the Open Sicilian. The resulting positions are sharp, with opposite-side attacks common and long theoretical lines in many variations.\n\n== History ==\nThe opening was analysed in the late 16th century. It became popular in the 20th century as players looked for fighting defences to 1.e4 that avoid symmetrical positions and give Black winning chances.\n\n== Open Sicilian ==\nAfter 2. Nf3 and 3. d4 White opens the position and gains a lead in development, while Black obtains a central pawn majority and the half-open c-file for counterplay against White's queenside.\n\n=== Najdorf Variation ===\nThe Najdorf, 5...a6, is a flexible move that prevents Nb5 and Bb5 and prepares ...e5 or ...e6. Black often expands on the queenside with ...b5 while White attacks on the kingside with f4, g4 or the English Attack setup of Be3, f3, Qd2 and g4. The variation is known for rich middlegames where both sides race to attack.\n\n=== Dragon Variation ===\nIn the Dragon Black fianchettoes the bishop on g7, where it bears down the long diagonal. The Yugoslav Attack, with opposite-side castling and a pawn storm by White, is the critical test, and Black relies on the exchange sacrifice on c3 for counterplay.\n\n== See also ==\nList of chess openings\n\n== References ==\nSome book, 1999.\n",
+ "fetched_at": "2026-12-09T00:00:00Z",
+ "config": {
+  "title": "Sicilian Defence",
+  "family": "sicilian"
+ }
+}

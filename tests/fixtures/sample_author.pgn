@@ -1,0 +1,59 @@
+[Event "The Caro-Kann Defense: Advance Variation"]
+[Site "https://lichess.org/study/AbCd1234/Ch000001"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B12"]
+[Opening "Caro-Kann Defense: Advance Variation"]
+[Annotator "https://lichess.org/@/sample_author"]
+[StudyName "The Caro-Kann Defense"]
+[ChapterName "Advance Variation"]
+[ChapterURL "https://lichess.org/study/AbCd1234/Ch000001"]
+
+{ In the Advance Variation White grabs space with e5 and tries to cramp Black. [%csl Ge5] } 1. e4 c6 2. d4 d5 3. e5 { White locks the center. Black's light-squared bishop is not blocked in, unlike the French, so the main idea is to develop it outside the pawn chain before playing e6. [%cal Gc8f5] } 3... Bf5 { The bishop comes to f5. Black's plan is ...e6, ...c5 to hit the d4 base of the chain, and ...Nc6 and ...Qb6 to pile up on d4. } 4. Nf3 ( 4. h4 { The aggressive Bayonet-style try, chasing the bishop with h4 and h5. Black should answer with ...h5 or ...h6 and keep the bishop on the long diagonal. } ) 4... e6 { Solid. Black now plans ...c5 and ...Nc6. A common mistake is playing ...c5 too late, which lets White set up c3 and Bd3 comfortably. [%eval 0.25] } 5. Be2 c5 *
+
+[Event "The Caro-Kann Defense: Exchange Variation"]
+[Site "https://lichess.org/study/AbCd1234/Ch000002"]
+[Result "*"]
+[StudyName "The Caro-Kann Defense"]
+[ChapterName "Exchange Variation"]
+[ChapterURL "https://lichess.org/study/AbCd1234/Ch000002"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 { The Exchange gives a symmetrical structure. White usually plays Bd3, c3 and Bf4, a Carlsbad structure with colors reversed. Black's typical plan is a minority attack with ...b5 and ...b4 against White's queenside, while White looks for kingside play with Qc2 and Ne5. } 4. Bd3 Nc6 5. c3 *
+
+[Event "Checkmate Patterns: Anastasia's Mate"]
+[Site "https://lichess.org/study/ZzZz9999/Ch000003"]
+[Result "*"]
+[StudyName "Checkmate Patterns"]
+[ChapterName "Anastasia's Mate"]
+[ChapterURL "https://lichess.org/study/ZzZz9999/Ch000003"]
+
+{ A knight and rook combine to trap the king on the edge of the board. This is a pattern, not an opening. } 1. e4 e5 *
+
+[Event "Openings You Need To Know: The French Defense"]
+[Site "https://lichess.org/study/QqQq5555/Ch000004"]
+[Result "*"]
+[StudyName "Openings You Need To Know"]
+[ChapterName "The French Defense"]
+[ChapterURL "https://lichess.org/study/QqQq5555/Ch000004"]
+
+1. e4 e6 { Black prepares ...d5 and accepts a slightly passive light-squared bishop in return for a very solid pawn chain. } 2. d4 d5 *
+
+[Event "Openings You Need To Know: King's Indian Attack"]
+[Site "https://lichess.org/study/QqQq5555/Ch000005"]
+[Result "*"]
+[StudyName "Openings You Need To Know"]
+[ChapterName "King's Indian Attack"]
+[ChapterURL "https://lichess.org/study/QqQq5555/Ch000005"]
+
+{ White fianchettoes and plays e4 later. This is a system for White and should not be confused with the King's Indian Defense. } 1. Nf3 d5 2. g3 *
+
+[Event "The Caro-Kann Defense: Setup chapter"]
+[Site "https://lichess.org/study/AbCd1234/SetUpFixture"]
+[Result "*"]
+[StudyName "The Caro-Kann Defense"]
+[ChapterName "Advance from move 5"]
+[ChapterURL "https://lichess.org/study/AbCd1234/SetUpFix"]
+[SetUp "1"]
+[FEN "rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5"]
+
+5. Be2 { White develops quietly and prepares castling; Black continues with ...c5 and ...Nc6 to pressure d4 as usual in the Advance. } 5... c5 6. O-O { White castles and keeps the centre. } *

@@ -1,0 +1,135 @@
+{
+  "_note": "Matching is case-insensitive, ignores apostrophes and punctuation, and works on whole words. 'aliases' assign a study/chapter/section to a family. 'variations' only label a passage once its family is known. 'exclude' phrases are blanked out before that family's aliases are checked (e.g. 'reversed sicilian' is an English line, not a Sicilian).",
+  "families": {
+    "ruy_lopez": {
+      "name": "Ruy Lopez",
+      "aliases": ["ruy lopez", "ruy", "spanish game", "spanish opening", "ruy ropez"],
+      "variations": {
+        "berlin": ["berlin"],
+        "marshall": ["marshall"],
+        "breyer": ["breyer"],
+        "chigorin": ["chigorin"],
+        "zaitsev": ["zaitsev"],
+        "exchange": ["exchange"],
+        "open": ["open variation", "open defence", "open defense"],
+        "closed": ["closed"],
+        "schliemann": ["schliemann", "jaenisch"],
+        "steinitz": ["steinitz"],
+        "morphy": ["morphy"]
+      }
+    },
+    "italian": {
+      "name": "Italian Game",
+      "aliases": ["italian game", "italian opening", "italian", "giuoco piano", "giuoco pianissimo", "evans gambit", "two knights defense", "two knights defence", "fried liver"],
+      "variations": {
+        "giuoco_pianissimo": ["pianissimo"],
+        "giuoco_piano": ["giuoco piano"],
+        "evans_gambit": ["evans"],
+        "two_knights": ["two knights", "fried liver", "traxler"],
+        "hungarian": ["hungarian"]
+      }
+    },
+    "sicilian": {
+      "name": "Sicilian Defense",
+      "aliases": ["sicilian", "najdorf", "alapin", "grand prix attack", "smith morra", "sveshnikov", "taimanov", "scheveningen"],
+      "exclude": ["reversed sicilian", "reverse sicilian"],
+      "variations": {
+        "najdorf": ["najdorf"],
+        "accelerated_dragon": ["accelerated dragon", "accelerated drago"],
+        "dragon": ["dragon"],
+        "alapin": ["alapin"],
+        "closed": ["closed sicilian", "closed variation"],
+        "grand_prix": ["grand prix"],
+        "smith_morra": ["smith morra", "morra"],
+        "sveshnikov": ["sveshnikov"],
+        "taimanov": ["taimanov"],
+        "scheveningen": ["scheveningen"],
+        "kan": ["kan variation"],
+        "rossolimo": ["rossolimo"],
+        "open": ["open sicilian", "open variation"]
+      }
+    },
+    "french": {
+      "name": "French Defense",
+      "aliases": ["french defense", "french defence", "french"],
+      "variations": {
+        "winawer": ["winawer"],
+        "advance": ["advance"],
+        "exchange": ["exchange"],
+        "tarrasch": ["tarrasch"],
+        "rubinstein": ["rubinstein"],
+        "classical": ["classical"],
+        "mccutcheon": ["mccutcheon"]
+      }
+    },
+    "caro_kann": {
+      "name": "Caro-Kann Defense",
+      "aliases": ["caro kann", "carokann", "caro"],
+      "variations": {
+        "advance": ["advance", "botvinnik carls", "bayonet"],
+        "exchange": ["exchange"],
+        "panov": ["panov"],
+        "classical": ["classical"],
+        "two_knights": ["two knights"],
+        "fantasy": ["fantasy", "qf3"],
+        "main_line": ["main line", "mainline"]
+      }
+    },
+    "queens_gambit": {
+      "name": "Queen's Gambit",
+      "aliases": ["queens gambit", "qga", "qgd", "slav", "semi slav", "albin"],
+      "variations": {
+        "accepted": ["accepted", "qga"],
+        "declined": ["declined", "qgd", "orthodox", "tartakower", "ragozin"],
+        "slav": ["slav"],
+        "semi_slav": ["semi slav", "meran"],
+        "exchange": ["exchange"],
+        "albin": ["albin"]
+      }
+    },
+    "kings_indian": {
+      "name": "King's Indian Defense",
+      "aliases": ["kings indian defense", "kings indian defence", "kings indian", "kings indi"],
+      "exclude": ["kings indian attack"],
+      "variations": {
+        "classical": ["classical"],
+        "samisch": ["samisch", "saemisch"],
+        "four_pawns": ["four pawns", "four pa"],
+        "bayonet": ["bayonet"],
+        "fianchetto": ["fianchetto"],
+        "averbakh": ["averbakh"],
+        "petrosian": ["petrosian"]
+      }
+    },
+    "london": {
+      "name": "London System",
+      "aliases": ["london system", "london", "jobava"],
+      "variations": {
+        "jobava": ["jobava"],
+        "vs_kings_indian": ["kings indian"],
+        "vs_d5": ["d5"]
+      }
+    },
+    "english": {
+      "name": "English Opening",
+      "aliases": ["english opening", "english", "reversed sicilian", "reverse sicilian", "anglo indian"],
+      "variations": {
+        "symmetrical": ["symmetrical"],
+        "reversed_sicilian": ["reversed sicilian", "reverse sicilian"],
+        "anglo_indian": ["anglo indian"],
+        "botvinnik": ["botvinnik"]
+      }
+    },
+    "scandinavian": {
+      "name": "Scandinavian Defense",
+      "aliases": ["scandinavian", "center counter", "centre counter"],
+      "variations": {
+        "qa5": ["qa5"],
+        "qd6": ["qd6"],
+        "modern": ["modern", "nf6"],
+        "portuguese": ["portuguese"],
+        "icelandic": ["icelandic"]
+      }
+    }
+  }
+}

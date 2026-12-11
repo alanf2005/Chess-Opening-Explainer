@@ -1,0 +1,477 @@
+{
+  "_note": "Wikipedia pages to fetch. 'family' tags every passage on the page; 'variation' is a default for pages about one line. Titles are resolved with redirects, so alternate spellings are fine. Missing pages are logged, not fatal. Concept pages get family 'general'. Removed 'Hanging pawns' (redirects to the whole Glossary of chess) and 'Pawn chain' (redirects to Pawn structure, a duplicate). Family 'auto' means the opening matcher names the family from the article title. Removed titles that do not exist or only redirect to a page already listed (e.g. 'Bishop pair' -> Glossary of chess).",
+  "pages": [
+    {
+      "title": "Ruy Lopez",
+      "family": "ruy_lopez"
+    },
+    {
+      "title": "Berlin Defence",
+      "family": "ruy_lopez",
+      "variation": "berlin"
+    },
+    {
+      "title": "Marshall Attack",
+      "family": "ruy_lopez",
+      "variation": "marshall"
+    },
+    {
+      "title": "Italian Game",
+      "family": "italian"
+    },
+    {
+      "title": "Giuoco Piano",
+      "family": "italian",
+      "variation": "giuoco_piano"
+    },
+    {
+      "title": "Two Knights Defense",
+      "family": "italian",
+      "variation": "two_knights"
+    },
+    {
+      "title": "Evans Gambit",
+      "family": "italian",
+      "variation": "evans_gambit"
+    },
+    {
+      "title": "Sicilian Defence",
+      "family": "sicilian"
+    },
+    {
+      "title": "Sicilian Defence, Najdorf Variation",
+      "family": "sicilian",
+      "variation": "najdorf"
+    },
+    {
+      "title": "Sicilian Defence, Dragon Variation",
+      "family": "sicilian",
+      "variation": "dragon"
+    },
+    {
+      "title": "Sicilian Defence, Alapin Variation",
+      "family": "sicilian",
+      "variation": "alapin"
+    },
+    {
+      "title": "French Defence",
+      "family": "french"
+    },
+    {
+      "title": "Caro-Kann Defence",
+      "family": "caro_kann"
+    },
+    {
+      "title": "Queen's Gambit",
+      "family": "queens_gambit"
+    },
+    {
+      "title": "Queen's Gambit Declined",
+      "family": "queens_gambit",
+      "variation": "declined"
+    },
+    {
+      "title": "Queen's Gambit Accepted",
+      "family": "queens_gambit",
+      "variation": "accepted"
+    },
+    {
+      "title": "Slav Defense",
+      "family": "queens_gambit",
+      "variation": "slav"
+    },
+    {
+      "title": "Semi-Slav Defense",
+      "family": "queens_gambit",
+      "variation": "semi_slav"
+    },
+    {
+      "title": "King's Indian Defence",
+      "family": "kings_indian"
+    },
+    {
+      "title": "London System",
+      "family": "london"
+    },
+    {
+      "title": "English Opening",
+      "family": "english"
+    },
+    {
+      "title": "Scandinavian Defense",
+      "family": "scandinavian"
+    },
+    {
+      "title": "Isolated pawn",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Minority attack",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Hedgehog (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Pawn structure",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Fianchetto",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Outpost (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Backward pawn",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Chess opening",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Scotch Game",
+      "family": "auto"
+    },
+    {
+      "title": "Vienna Game",
+      "family": "auto"
+    },
+    {
+      "title": "Petrov's Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Philidor Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Four Knights Game",
+      "family": "auto"
+    },
+    {
+      "title": "King's Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Bishop's Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Danish Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Ponziani Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Center Game",
+      "family": "auto"
+    },
+    {
+      "title": "Latvian Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Elephant Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Pirc Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Modern Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Alekhine's Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Nimzowitsch Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Owen's Defence",
+      "family": "auto"
+    },
+    {
+      "title": "St. George Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Nimzo-Indian Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Queen's Indian Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Bogo-Indian Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Grünfeld Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Benoni Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Modern Benoni",
+      "family": "auto"
+    },
+    {
+      "title": "Benko Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Dutch Defence",
+      "family": "auto"
+    },
+    {
+      "title": "Old Indian Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Budapest Gambit",
+      "family": "indian_defense"
+    },
+    {
+      "title": "Albin Countergambit",
+      "family": "auto"
+    },
+    {
+      "title": "Chigorin Defense",
+      "family": "queens_gambit"
+    },
+    {
+      "title": "Tarrasch Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Catalan Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Réti Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Bird's Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Larsen's Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Trompowsky Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Torre Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Colle System",
+      "family": "auto"
+    },
+    {
+      "title": "King's Indian Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Stonewall Attack",
+      "family": "queens_pawn_game"
+    },
+    {
+      "title": "Blackmar–Diemer Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Richter–Veresov Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Polish Opening",
+      "family": "auto"
+    },
+    {
+      "title": "Grob's Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Englund Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Semi-Tarrasch Defense",
+      "family": "auto"
+    },
+    {
+      "title": "Sicilian Defence, Sveshnikov Variation",
+      "family": "auto"
+    },
+    {
+      "title": "Sicilian Defence, Scheveningen Variation",
+      "family": "auto"
+    },
+    {
+      "title": "Sicilian Defence, Accelerated Dragon",
+      "family": "sicilian",
+      "variation": "accelerated_dragon"
+    },
+    {
+      "title": "Smith–Morra Gambit",
+      "family": "auto"
+    },
+    {
+      "title": "Wing Gambit",
+      "family": "sicilian"
+    },
+    {
+      "title": "Fried Liver Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Ruy Lopez, Exchange Variation",
+      "family": "auto"
+    },
+    {
+      "title": "King's Indian Defence, Four Pawns Attack",
+      "family": "auto"
+    },
+    {
+      "title": "Doubled pawns",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Passed pawn",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Pawn storm",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Exchange sacrifice",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Initiative (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Tempo (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Gambit",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Hypermodernism (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Castling",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Opposite-coloured bishops",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Open file",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Sacrifice (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Zugzwang",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Chess strategy",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Chess tactic",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Fork (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Pin (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Skewer (chess)",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Discovered attack",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Fool's mate",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Scholar's mate",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Legal's mate",
+      "family": "general",
+      "concept": true
+    },
+    {
+      "title": "Fishing Pole Trap",
+      "family": "general",
+      "concept": true
+    }
+  ]
+}

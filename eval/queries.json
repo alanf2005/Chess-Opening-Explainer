@@ -1,0 +1,26 @@
+{
+  "queries": [
+    {"id": "q01", "query": "plans for black in the najdorf"},
+    {"id": "q02", "query": "how to attack the king in the dragon"},
+    {"id": "q03", "query": "ideas behind the berlin defense endgame"},
+    {"id": "q05", "query": "black's plan against the advance variation of the french"},
+    {"id": "q06", "query": "where should the light squared bishop go in the french defense"},
+    {"id": "q07", "query": "caro kann advance variation plan with c5"},
+    {"id": "q08", "query": "minority attack in the queen's gambit declined exchange"},
+    {"id": "q09", "query": "how to play with an isolated queen pawn"},
+    {"id": "q10", "query": "kingside pawn storm in the king's indian defense"},
+    {"id": "q11", "query": "how should black fight the london system"},
+    {"id": "q12", "query": "typical plans in the reversed sicilian english opening"},
+    {"id": "q13", "query": "what to do after 3...qa5 in the scandinavian"},
+    {"id": "q14", "query": "marshall attack pawn sacrifice compensation"},
+    {"id": "q15", "query": "common mistakes in the queen's gambit accepted"},
+    {"id": "q16", "query": "what are the main ideas in the slav defense"},
+    {"id": "q17", "query": "white's plan in the closed ruy lopez"},
+    {"id": "q18", "query": "how to punish an early queen move in the opening"},
+    {"id": "q19", "query": "how white uses a space advantage in closed positions like the advance french"},
+    {"id": "q20", "query": "plans for white in the italian game"},
+    {"id": "q21", "query": "how to play the queen's gambit declined exchange variation"},
+    {"id": "q22", "query": "plans for white in the jobava london"},
+    {"id": "q23", "query": "key squares to control in the stonewall dutch"}
+  ]
+}

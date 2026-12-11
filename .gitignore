@@ -1,0 +1,11 @@
+# Raw downloads and derived text. Lichess study text belongs to its authors and is
+# fetched at run time instead of being redistributed in this repo.
+data/raw/
+data/processed/
+data/corpus.jsonl
+data/index_cache/
+*.pgn.part
+__pycache__/
+.venv/
+.env
+collect_log.txt
